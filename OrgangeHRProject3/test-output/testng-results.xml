@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-08T18:16:05 IST" name="Suite" finished-at="2026-02-08T18:17:28 IST" duration-ms="82430">
+    <groups>
+    </groups>
+    <test started-at="2026-02-08T18:16:05 IST" name="Test" finished-at="2026-02-08T18:17:28 IST" duration-ms="82430">
+      <class name="testcases.OrangeHRMEndEndTesting">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testcases.OrangeHRMEndEndTesting@618b19ad]" started-at="2026-02-08T18:16:05 IST" name="setUp" finished-at="2026-02-08T18:16:07 IST" duration-ms="1709" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ShoppersEndToEnd()[pri:0, instance:testcases.OrangeHRMEndEndTesting@618b19ad]" started-at="2026-02-08T18:16:07 IST" name="ShoppersEndToEnd" finished-at="2026-02-08T18:17:27 IST" duration-ms="80166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShoppersEndToEnd -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.OrangeHRMEndEndTesting@618b19ad]" started-at="2026-02-08T18:17:27 IST" name="tearDown" finished-at="2026-02-08T18:17:28 IST" duration-ms="504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.OrangeHRMEndEndTesting -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
